@@ -1,0 +1,501 @@
+﻿person_id,first_name_fa,first_name_en,last_name_fa,last_name_en,age,province_fa,province_en,province_id,year,course,course_category,registration_type,job_title,gender
+1,حسین,Hossein,قلی زاده,Gholizadeh,21,تهران,Tehran,24,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+2,عباس,Abbas,غبیشاوی,Ghabishavi,20,آذربایجان شرقی,East Azarbaijan,4,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Student,m
+3,حسین,Hossein,قادری,Ghadiri,25,کرمانشاه,Kermanshah,6,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Researcher,m
+4,سمانه,Samaneh,مهرانگیز,Mehrangiz,26,آذربایجان شرقی,East Azarbaijan,4,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Student,f
+4,سمانه,Samaneh,مهرانگیز,Mehrangiz,26,آذربایجان شرقی,East Azarbaijan,4,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,f
+5,جواد,Javad,هادی راد,Hadi Rad,21,خراسان شمالی,North Khorasan,29,2015,Scripting in ABAQUS (Python),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+6,گلناز,Golnaz,آیتی,Aiti,20,مازندران,Mazandaran,3,2015,Meshing and Pre-processing with HyperMesh,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+7,فرزانه,Farzaneh,حقی,Haqi,21,قم,Qom,26,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+8,اعظم,Azam,فیوضی,Feyzui,24,آذربایجان غربی,Western Azerbaijan,5,2015,ANSYS Workbench Mechanical (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+9,آتنا,Atena,حسن نژاد,Hasan Nejad,24,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,AUTODYN,Solid Mechanics & Dynamics Courses,Without Referral,Researcher,f
+10,زهرا,Zahra,شهریاری گرائی,Shahriyari Gerai,31,گلستان,Golestan,28,2015,ANSYS Workbench Mechanical (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+11,شاهین,Shahin,نیک‌روش,Nikrosh,21,تهران,Tehran,24,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Student,m
+12,شهرام,Shahram,همتی,Hamati,27,خراسان شمالی,North Khorasan,29,2015,3D Printer Building Workshop,Manufacturing & Production Courses,Without Referral,Engineer,m
+13,شبنم,Shabnam,حیدری جوزدانی,Heydari Jozdani,21,زنجان,Zanjan,20,2015,AUTODYN,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+14,بیتا,Bita,رستگار,Rostegar,23,کرمانشاه,Kermanshah,6,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,f
+15,سحر,Sahar,بهمنی,Bahmani,26,تهران,Tehran,24,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Engineer,f
+16,نازنین,Nazanin,اکرمی ابرقوئی,Akrami Abarkouhi,21,خوزستان,Khuzestan,7,2015,General Calibration (Metrology),Manufacturing & Production Courses,Without Referral,Student,f
+17,مهسا,Mahsa,جهان خواه,Jahankhah,21,هرمزگان,Hormozgan,23,2015,Sheet Metal (Press/Stamping) Die Design in SolidWorks,Mold & Die Processes,Without Referral,Student,f
+18,سمانه,Samaneh,دانشور,Daneshvar,42,کرمان,Kerman,9,2015,SolidWorks (Beginner),Design (CAD) Courses,Without Referral,Researcher,f
+19,نیلوفر,Niloufar,حسینی,Hosseini,21,گیلان,Gilan,2,2015,Reliability Engineering,Manufacturing & Production Courses,Without Referral,Student,f
+20,کاظم,Kazem,معینی,Moieni,22,خراسان رضوی,Khorasan Razavi,10,2015,Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+21,صدیقه,Sedigheh,نوروزنیا,Norooznia,30,قزوین,Qazvin,27,2015,Composite Analysis in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+22, , , , ,21,بوشهر,Bushehr,19,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+23,انسیه,Ensiyeh,رامین پور,Raminpour,20,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Student,f
+24,محسن,Mohsen,آقازاده,Aghazadeh,27,مرکزی,Markazi,1,2015,Excel (Beginner),General Courses,Without Referral,Student,m
+24,محسن,Mohsen,آقازاده,Aghazadeh,27,مرکزی,Markazi,1,2015,Excel (Advanced),General Courses,Without Referral,Student,m
+25,ملیحه,Maliheh,غلامی,Gholami,27,فارس,Fars,8,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Others,f
+26,قاسم,Ghasem,رستمی,Rostami,32,فارس,Fars,8,2015,Plastic Injection Molding Process Simulation with Moldflow,Mold & Die Processes,Without Referral,Student,m
+27,بهاره,Bahareh,کر,Kar,31,بوشهر,Bushehr,19,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Engineer,f
+27,بهاره,Bahareh,کر,Kar,31,بوشهر,Bushehr,19,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Engineer,f
+28,نرگس,Narges,دباغیان,Dabbaghian,22,خوزستان,Khuzestan,7,2015,VUMAT Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+29,مسعود,Masoud,عباسی,Abbasi,24,آذربایجان شرقی,East Azarbaijan,4,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+30,علی,Ali,سعادت زاده,Saadat Zadeh,21,آذربایجان غربی,Western Azerbaijan,5,2015,Micromechanics,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+31,امیر,Amir,محمدپور,Mohammadpour,23,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+32,اعظم,Azam,مقدم,Moghadam,27,فارس,Fars,8,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Student,f
+33,مازیار,Maziar,معتمدی,Mo'tamedi,23,سمنان,Semnan,21,2015,Discrete Phase Model (DPM) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+34,مهتاب,Mahtab,قربانی,Ghorbani,25,زنجان,Zanjan,20,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Engineer,f
+35,مسعود,Masoud,حبیبی,Habibi,21,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Combustion Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+36,مسعود,Masoud,حسین شهریاری,Hosseini Shahriari,27,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Engineer,m
+36,مسعود,Masoud,حسین شهریاری,Hosseini Shahriari,27,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Autodesk Inventor (Advanced),Design (CAD) Courses,Without Referral,Engineer,m
+37,المیرا,Elmira,باریک‌بین,Barikbin,30,اردبیل,Ardabil,25,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Engineer,f
+38,معصومه,Masoumeh,استادی,Ostadie,22,هرمزگان,Hormozgan,23,2015,Pump Design with CFturbo,Fluid Mechanics Courses,Without Referral,Student,f
+39,علی,Ali,مشهدی,Moshadi,26,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Researcher,m
+40,متین,Matin,رستمی سیاهوئی,Rostami Siyahoui,23,مازندران,Mazandaran,3,2015,SolidWorks (Beginner),Design (CAD) Courses,Without Referral,Student,m
+41,امیرحسین,Amirhossein,فرجی,Faraji,24,آذربایجان غربی,Western Azerbaijan,5,2015,OpenFOAM (Beginner),Fluid Mechanics Courses,Without Referral,Engineer,m
+42,حسن,Hasan,سرفراز,Sarfaraz,30,قزوین,Qazvin,27,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+43,پروین,Parvin,صادقی,Sadeghi,20,ایلام,Ilam,17,2015,MATLAB (Beginner),General Courses,Without Referral,Student,f
+44,معصومه,Masoumeh,حبیب اگهی,Habib Aghaei,21,کردستان,Kurdistan,13,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+45,عباس,Abbas,میرمعینی,Mirma'ini,23,کردستان,Kurdistan,13,2015,Geomagic Design (Reverse Engineering CAD),Manufacturing & Production Courses,Without Referral,Student,m
+46,هومن,Houman,بلوچ,Baluch,22,خراسان جنوبی,South Khorasan,30,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,m
+47,سحر,Sahar,آزفنداک,Azfandak,20,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+48,یلدا,Yalda,ابراهیمی,Ibrahimi,23,بوشهر,Bushehr,19,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,f
+49,پگاه,Pegah,فلاحتی پائین دروازه,Fallahati Paeen Darvaze,21,خوزستان,Khuzestan,7,2015,Simulation and Analysis with LS-DYNA (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+49,پگاه,Pegah,فلاحتی پائین دروازه,Fallahati Paeen Darvaze,21,خوزستان,Khuzestan,7,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+50,بهنام,Behnam,نظری لمر,Nazari Lamer,23,کرمانشاه,Kermanshah,6,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+51,یوسف,Yousef,جعاوله,Javaheri,28,یزد,Yazd,22,2015,Reliability Engineering,Manufacturing & Production Courses,Without Referral,Student,m
+52,تورج,Touraj,دهقانی,Dehqani,24,خراسان رضوی,Khorasan Razavi,10,2015,Combustion Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Engineer,m
+53,سینا,Sina,عتابی پور,Atabi Pour,23,قزوین,Qazvin,27,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,m
+54,احمد,Ahmad,دارائی,Darayi,20,خراسان جنوبی,South Khorasan,30,2015,Data Science with Python,General Courses,Without Referral,Student,m
+55,صادق,Sadegh,عرب,Arab,22,گیلان,Gilan,2,2015,Optimization in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+56,علی,Ali,زارعی,Zarei,25,همدان,Hamedan,14,2015,Point Cloud Processing in CATIA (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,m
+57,غزل,Ghazal,وطنخواه,Vatankhah,22,البرز,Alborz,31,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),General Courses,Without Referral,Student,f
+10,زهرا,Zahra,شهریاری گرائی,Shahriyari Gerai,31,گلستان,Golestan,28,2015,ANSYS Workbench Mechanical (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+59,موسی,Mousa,سفیدبخت,Sefidbakht,35,سمنان,Semnan,21,2015,Meshing and Pre-processing with HyperMesh,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+60,آتنا,Atena,حاجی شیزری,Haji Shizari,21,مازندران,Mazandaran,3,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+61,پژمان,Pejman,صبوری,Sabouri,22,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,m
+62,سجاد,Sajjad,سلیمان نیا,Soleimanian,22,اصفهان,Esfahan,11,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+63,امیرعلی,Amirali,کهتری,Khatri,22,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,m
+64,امیرعلی,Amirali,گلی زاده,Golizadeh,22,زنجان,Zanjan,20,2015,AUTODYN,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+65,زهرا,Zahra,بایزیدی,Bayazidi,36,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Scripting in ABAQUS (Python),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+66,محسن,Mohsen,فنجان پور,Fanjanpour,24,ایلام,Ilam,17,2015,Academic Paper Writing Workshop,General Courses,Without Referral,Others,m
+67,مصطفی,Mostafa,جنتی,Jannati,26,گیلان,Gilan,2,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),General Courses,Without Referral,Researcher,m
+68,محسن,Mohsen,قران نویس,Quran Writer,21,بوشهر,Bushehr,19,2015,Sheet Metal (Press/Stamping) Die Design in SolidWorks,Mold & Die Processes,Without Referral,Student,m
+69,هانیه,Haniyeh,پیدائی,Paydai,25,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,C++ Programming,General Courses,Without Referral,Engineer,f
+70,مریم,Maryam,رحیمی,Rahimi,30,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Simulation with STAR-CCM+,Fluid Mechanics Courses,Without Referral,Engineer,f
+71,طاها,Taha,سبحانی,Sobhani,24,خراسان رضوی,Khorasan Razavi,10,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+72,مرضیه,Marzieh,لطفی,Lotfi,31,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+73,پیمان,Peyman,اصلانی,Aslani,27,قم,Qom,26,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,m
+74,نازنین,Nazanin,رحمان پور,Rahmanpour,22,کرمانشاه,Kermanshah,6,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,f
+75,هانیه,Haniyeh,میرداروطن,Mirdarvatn,26,یزد,Yazd,22,2015,FORTRAN Programming for CFD Applications,Fluid Mechanics Courses,Without Referral,Student,f
+76,هادی,Hadi,ایزدیان,Izadyan,22,کرمان,Kerman,9,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+77,یاسر,Yaser,تیموری,Timuri,21,بوشهر,Bushehr,19,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+78,بهزاد,Behzad,هشتادانی,Hashtadani,22,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,m
+79,طاها,Taha,صوفی,Sufi,21,زنجان,Zanjan,20,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+79,طاها,Taha,صوفی,Sufi,21,زنجان,Zanjan,20,2015,Hydraulics & Pneumatics (Advanced),Fluid Mechanics Courses,Without Referral,Student,m
+80,منصور,Mansour,عسکری,Askari,33,مازندران,Mazandaran,3,2015,Combustion Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Researcher,m
+81,مرضیه,Marzieh,حافظی فرد,Hafezi Fard,23,اصفهان,Esfahan,11,2015,Data Science with Python,General Courses,Without Referral,Student,f
+82,مهرنوش,Mehrnoosh,علمشاهی,Alamshahi,26,یزد,Yazd,22,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Researcher,f
+82,مهرنوش,Mehrnoosh,علمشاهی,Alamshahi,26,یزد,Yazd,22,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Researcher,f
+83,نازنین,Nazanin,حاتمی کاه کش,Hatami Kahkashan,29,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Plastic Injection Mold Design in SolidWorks,Mold & Die Processes,Without Referral,Engineer,f
+84,سمیرا,Samira,جهانخواه,Jahanvakh,24,مرکزی,Markazi,1,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Engineer,f
+85,ندا,Neda,رحمتی,Rahmati,20,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Student,f
+86,ناصر,Naser,طاهرفر,Taherfar,21,اردبیل,Ardabil,25,2015,Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+87,سپهر,Sepehr,عباسی,Abbasi,22,سمنان,Semnan,21,2015,OpenFOAM (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+88,ابوالفضل,Abolfazl,صالح,Saleh,26,همدان,Hamedan,14,2015,MATLAB (Beginner),General Courses,Without Referral,Others,m
+89,نسترن,Nastaran,پالاهنگ,Palahang,23,زنجان,Zanjan,20,2015,Excel (Beginner),General Courses,Without Referral,Student,f
+89,نسترن,Nastaran,پالاهنگ,Palahang,23,زنجان,Zanjan,20,2015,Excel (Advanced),General Courses,Without Referral,Student,f
+90,نسرین,Nasrin,سرحدی حسن‌آباد,Sardari Hasanabad,23,سمنان,Semnan,21,2015,Multibody Dynamics Simulation with MSC Adams,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+91,سوگند,Sogand,مداحی,Madhahi,22,خراسان جنوبی,South Khorasan,30,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Student,f
+92,هومن,Houman,محمدطالبی,Mohammad Talebi,21,گیلان,Gilan,2,2015,Simulation and Analysis with LS-DYNA (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+93,کبری,Kobra,نیک‌روش,Nikrosh,22,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Optimization in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+94,عباس,Abbas,خیرخواه,Kheirkhah,23,هرمزگان,Hormozgan,23,2015,Academic Paper Writing Workshop,General Courses,Without Referral,Student,m
+95,ناصر,Naser,غریب,Gharib,26,خراسان شمالی,North Khorasan,29,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Researcher,m
+96,وحید,Vahid,محمودی,Mohammadi,26,آذربایجان شرقی,East Azarbaijan,4,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Student,m
+97,امیرعلی,Amirali,رحیمی,Rahimi,24,یزد,Yazd,22,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+98,فرشته,Fereshteh,نیکومنش,Nikoumanesh,21,تهران,Tehran,24,2015,Simulation with STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,f
+99,ملیحه,Maliheh,جمال پور,Jamali Poor,26,خراسان جنوبی,South Khorasan,30,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,f
+100,زیبا,Ziba,باقری نسب,Bagheri Nasab,27,لرستان,Lorestan,16,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Others,f
+101,اعظم,Azam,بناءیزدی,Banayezadi,25,کردستان,Kurdistan,13,2015,Combustion Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Others,f
+102,هستی,Hasti,قادری,Ghadiri,25,کردستان,Kurdistan,13,2015,"Pressure Vessel Design per ASME Section VIII, Division 2",Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+103,متین,Matin,جعفرزاده,Jafarzadeh,24,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Combustion Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+104,نادر,Nader,طاهرخانی,Taherkhani,24,سمنان,Semnan,21,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,m
+105,فاطمه,Fatemeh,غربا,Ghorba,23,مرکزی,Markazi,1,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Student,f
+106,شاهین,Shahin,شمشیریان,Shamshiryan,21,گلستان,Golestan,28,2015,ANSYS Workbench Mechanical (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+106,شاهین,Shahin,شمشیریان,Shamshiryan,21,گلستان,Golestan,28,2015,ANSYS Workbench Mechanical (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+107,سجاد,Sajjad,بارانی شیخ رباط,Barani Sheikh Robat,26,قم,Qom,26,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Researcher,m
+108,سجاد,Sajjad,تقوی چمازکتی,Taqvi Chamazakti,31,مرکزی,Markazi,1,2015,Gear Design with KISSsoft,Manufacturing & Production Courses,Without Referral,Student,m
+109,مسعود,Masoud,حسینی پور,Hosseini Pour,24,کرمان,Kerman,9,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Student,m
+109,مسعود,Masoud,حسینی پور,Hosseini Pour,24,کرمان,Kerman,9,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,m
+110,محمدرضا,Mohammadreza,انصاری,Ansari,21,مازندران,Mazandaran,3,2015,Thermal and Creep Subroutines in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+111,دانیال,Danial,مؤمنی,Momeni,23,آذربایجان شرقی,East Azarbaijan,4,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Student,m
+112,طاها,Taha,شامی,Shami,21,لرستان,Lorestan,16,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+113,سمیرا,Samira,حسینی,Hosseini,21,خراسان رضوی,Khorasan Razavi,10,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,f
+114,مهرداد,Mehrdad,سنچولی,Sancholi,23,قم,Qom,26,2015,VUMAT Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+115,ناصر,Naser,کریمی مزیدی,Karimi Mazidi,22,خراسان جنوبی,South Khorasan,30,2015,Reliability Engineering,Manufacturing & Production Courses,Without Referral,Student,m
+116,مرتضی,Morteza,ریاحی پور,Riyahi Pour,26,یزد,Yazd,22,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+116,مرتضی,Morteza,ریاحی پور,Riyahi Pour,26,یزد,Yazd,22,2015,Hydraulics & Pneumatics (Advanced),Fluid Mechanics Courses,Without Referral,Student,m
+63,امیرعلی,Amirali,کهتری,Khatri,22,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Forging Die Design (Advanced),Mold & Die Processes,Without Referral,Student,m
+118,امیرعلی,Amirali,علی زاده,Alizadeh,25,آذربایجان شرقی,East Azarbaijan,4,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+119,فرزانه,Farzaneh,زیارتی,Ziyarti,32,گلستان,Golestan,28,2015,Python Programming,General Courses,Without Referral,Engineer,f
+120,مصطفی,Mostafa,حسینی,Hosseini,23,خراسان رضوی,Khorasan Razavi,10,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,m
+121,سیما,Sima,فتاحی,Fattahi,23,هرمزگان,Hormozgan,23,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Student,f
+122,مهسا,Mahsa,قجری,Qajari,20,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,AutoCAD (General),Design (CAD) Courses,Without Referral,Student,f
+123,اکرم,Akram,غلامی,Gholami,21,تهران,Tehran,24,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,f
+124,سمانه,Samaneh,عباسی نیا,Abbasi Nia,23,لرستان,Lorestan,16,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Student,f
+125,یوسف,Yousef,مهدوی پور,Mahdavi Pour,22,سمنان,Semnan,21,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Student,m
+126,پروین,Parvin,قربانی,Ghorbani,21,لرستان,Lorestan,16,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,f
+127,جواد,Javad,بیات,Bayat,21,اردبیل,Ardabil,25,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+128,مینا,Mina,مرادی,Moradi,25,خراسان رضوی,Khorasan Razavi,10,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Engineer,f
+129,امیر,Amir,معصومی,Masoumi,26,خراسان جنوبی,South Khorasan,30,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Engineer,m
+130,نازنین,Nazanin,کفاش,Shoemaker,21,کرمانشاه,Kermanshah,6,2015,Simulation with STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,f
+131,امیر,Amir,رجبی,Rajabi,24,خراسان رضوی,Khorasan Razavi,10,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Engineer,m
+132,الهام,Elham,خسروجردی,Khosrojerdi,25,خراسان رضوی,Khorasan Razavi,10,2015,Working with ABAQUS Input (INP) Files,Solid Mechanics & Dynamics Courses,Without Referral,Others,f
+133,مهدیه,Mahdiyeh,کاکائی,Kakayi,20,کرمان,Kerman,9,2015,Plastic Injection Mold Design in SolidWorks,Mold & Die Processes,Without Referral,Student,f
+134,بابک,Babak,احمدی,Ahmadi,33,تهران,Tehran,24,2015,Thermal and Creep Subroutines in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+135,سمانه,Samaneh,احمدی,Ahmadi,25,لرستان,Lorestan,16,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Student,f
+136,فرید,Farid,حسن‌زاده,Hasanzadeh,24,قزوین,Qazvin,27,2015,Python Programming,General Courses,Without Referral,Others,m
+137,یلدا,Yalda,مرشدی,Morshedi,23,مرکزی,Markazi,1,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Student,f
+92,هومن,Houman,محمدطالبی,Mohammad Talebi,21,گیلان,Gilan,2,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+139,رویا,Roya,کیاء,Kia,20,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,AutoCAD (General),Design (CAD) Courses,Without Referral,Student,f
+140,صدیقه,Sedigheh,سروری,Sarvari,27,قزوین,Qazvin,27,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+141,سحر,Sahar,جعفری,Jafari,22,قزوین,Qazvin,27,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Student,f
+142,,,,,23,خراسان جنوبی,South Khorasan,30,2015,Geomagic Control (3D Inspection/Metrology),Manufacturing & Production Courses,Without Referral,Student,f
+143,پگاه,Pegah,دهقان منشادی,Dehghan Monshadi,34,آذربایجان شرقی,East Azarbaijan,4,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Engineer,f
+144,ماهان,Mahan,افتخاری,Aftakhari,23,آذربایجان شرقی,East Azarbaijan,4,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+145,سحر,Sahar,عزیزی,Azizi,21,مرکزی,Markazi,1,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+146,ریحانه,Reyhaneh,شیری,Shiri,23,مرکزی,Markazi,1,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+147,عاطفه,Atefeh,راستگو,Rastgo,24,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Engineer,f
+148,یاسمن,Yasaman,مؤمنی,Momeni,28,مازندران,Mazandaran,3,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Student,f
+149,سجاد,Sajjad,محمدی,Mohammadi,21,گیلان,Gilan,2,2015,Plastic Injection Mold Design in SolidWorks,Mold & Die Processes,Without Referral,Student,m
+150,آتنا,Atena,شیخ زاده,Sheikhzadeh,22,فارس,Fars,8,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,f
+151,زینب,Zeinab,دهیمی نژاد,Dehimi Nejad,21,هرمزگان,Hormozgan,23,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Student,f
+152,سارا,Sara,کورکی قرائی,Korki Ghorai,20,سمنان,Semnan,21,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Student,f
+153,سارا,Sara,فقیه عبدالهی,Faqih Abdollahi,24,مرکزی,Markazi,1,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+154,سعید,Saeed,موسوی گوشلوندانی,Mousavi Goushlavandi,28,خراسان شمالی,North Khorasan,29,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),General Courses,Without Referral,Engineer,m
+155,مصطفی,Mostafa,محمدعلی زاده مقدم,Mohammad Ali Zadeh Moghaddam,25,آذربایجان شرقی,East Azarbaijan,4,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Researcher,m
+156,شهره,Shohreh,زارعی,Zarei,34,مازندران,Mazandaran,3,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Student,f
+157,کاوه,Kaveh,کاکاپور,Kakpour,25,هرمزگان,Hormozgan,23,2015,"Pressure Vessel Design per ASME Section VIII, Division 2",Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+158,رامین,Ramin,تلم خانی,Talm Khani,28,فارس,Fars,8,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+159,محمدجواد,Mohammadjavad,راوش,Ravash,43,خراسان رضوی,Khorasan Razavi,10,2015,Design of Experiments (DOE),General Courses,Without Referral,Engineer,m
+18,سمانه,Samaneh,دانشور,Daneshvar,42,کرمان,Kerman,9,2015,SolidWorks (Advanced),Design (CAD) Courses,Without Referral,Researcher,f
+161,مرتضی,Morteza,جعفری,Jafari,22,خوزستان,Khuzestan,7,2015,Python Programming,General Courses,Without Referral,Student,m
+162,معصومه,Masoumeh,نادری دره شوری,Naderi Darreshouri,21,ایلام,Ilam,17,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Student,f
+163,سهراب,Sohrab,غلامحسینی,Gholamhosseini,21,کردستان,Kurdistan,13,2015,Geomagic Design (Reverse Engineering CAD),Manufacturing & Production Courses,Without Referral,Student,m
+62,سجاد,Sajjad,سلیمان نیا,Soleimanian,22,اصفهان,Esfahan,11,2015,ABAQUS (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+165,الهام,Elham,محمدنژاد,Mohammadi Nejad,22,کردستان,Kurdistan,13,2015,Citation Management with EndNote,General Courses,Without Referral,Student,f
+166,سحر,Sahar,عباس پور,Abbaspour,28,زنجان,Zanjan,20,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+166,سحر,Sahar,عباس پور,Abbaspour,28,زنجان,Zanjan,20,2015,ABAQUS (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+167,راضیه,Razieh,رمضانی کله بنی,Ramazani Kaleh Bani,20,خراسان رضوی,Khorasan Razavi,10,2015,Meshing and Pre-processing with HyperMesh,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+168,میلاد,Milad,کیانی فلاورجانی,Kiani Flowerjani,26,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,"Pressure Vessel Design per ASME Section VIII, Division 2",Solid Mechanics & Dynamics Courses,Without Referral,Others,m
+169,خسرو,Khosrow,جانه,Jāneh,21,همدان,Hamedan,14,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Student,m
+170,نگار,Negar,عسکری,Askari,24,بوشهر,Bushehr,19,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Engineer,f
+171,NULL,NULL,NULL,NULL,20,کرمانشاه,Kermanshah,6,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Student,m
+172,اعظم,Azam,بادرستانی,Badrashtani,30,اردبیل,Ardabil,25,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),General Courses,Without Referral,Student,f
+173,محمدرضا,Mohammadreza,شریفی,Sharifi,28,قم,Qom,26,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Researcher,m
+174,فائزه,Faezeh,مسموعی,Masmooi,30,خراسان جنوبی,South Khorasan,30,2015,Plastic Injection Mold Design in SolidWorks,Mold & Die Processes,Without Referral,Others,f
+175,خسرو,Khosrow,البوغبیش,Alboghabish,23,اصفهان,Esfahan,11,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+176,نیلوفر,Niloufar,شایان پور,Shayanpour,34,زنجان,Zanjan,20,2015,Micromechanics,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+177,احمد,Ahmad,لک زائی,Lakzai,23,خراسان جنوبی,South Khorasan,30,2015,ANSYS Workbench Mechanical (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+177,vquxstucuemh,wzeotjcjluz,asohyggb,qpbhqfwi fsr,23,خراسان جنوبی,South Khorasan,30,2015,ANSYS Workbench Mechanical (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+178,اعظم,Azam,آذرنیوشان,Azarnyushan,22,یزد,Yazd,22,2015,Composite Analysis in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+179,حسین,Hossein,پوراسمعیلی حسین آبادی,Pourasemiili Hosseini Abadi,22,قم,Qom,26,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,m
+180,حسن,Hasan,حسین زاده ثانی,Hosseinzadeh Sani,25,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Engineer,m
+181,مجید,Majid,حسینی گولکنی,Hosseini Golakani,42,خراسان رضوی,Khorasan Razavi,10,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+182,دنیا,Donya,سلیمانی,Soleimani,22,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+183,لیلا,Leila,حسین پناهی تازه آباد,Hosseinpahani Tazeh Abad,29,البرز,Alborz,31,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Engineer,f
+184,پیمان,Peyman,غفاری نقنه,Ghaffari Naqneh,20,خراسان جنوبی,South Khorasan,30,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,m
+185,الهام,Elham,حمیدی,Hamidi,20,خوزستان,Khuzestan,7,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Student,f
+186,شادی,Shadi,امیری نیا,Amiri Nia,22,آذربایجان غربی,Western Azerbaijan,5,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Student,f
+187,اکرم,Akram,رحمانی منفرد,Rahmani Monfred,24,اردبیل,Ardabil,25,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Engineer,f
+188,صدیقه,Sedigheh,موسوی,Mousavi,21,خراسان شمالی,North Khorasan,29,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Student,f
+189,محمدحسین,Mohammadhossein,تاجریان,Tajarian,21,قم,Qom,26,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,m
+190,ناصر,Naser,خسروی,Khosravi,24,همدان,Hamedan,14,2015,AUTODYN,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+191,مهرنوش,Mehrnoosh,سام دلیری,Sam Deliri,21,مازندران,Mazandaran,3,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Student,f
+192,مجید,Majid,شکوهی,Shokouhi,21,مازندران,Mazandaran,3,2015,Academic Paper Writing Workshop,General Courses,Without Referral,Student,m
+193,سجاد,Sajjad,هاشمی,Hashemi,23,سمنان,Semnan,21,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,m
+194,سمیرا,Samira,مصطفائی,Mostafavi,21,کردستان,Kurdistan,13,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,f
+195,رضا,Reza,مردان زاده,Mardan Zadeh,24,هرمزگان,Hormozgan,23,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,m
+196,زیبا,Ziba,قاسمی,Ghasemi,28,فارس,Fars,8,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Researcher,f
+197,مهسا,Mahsa,قاریان,Qarian,29,اردبیل,Ardabil,25,2015,Combustion Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+198,امیر,Amir,قلی زاده,Gholizadeh,24,کرمانشاه,Kermanshah,6,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Engineer,m
+199,یلدا,Yalda,کوهساری,Kuhsari,23,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+200,مهناز,Mahnaz,یزدان بخش,Yazdanbakhsh,23,لرستان,Lorestan,16,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+40,متین,Matin,رستمی سیاهوئی,Rostami Siyahoui,23,مازندران,Mazandaran,3,2015,SolidWorks (Advanced),Design (CAD) Courses,Without Referral,Student,m
+202,امید,Omid,ایمانی,Imani,21,یزد,Yazd,22,2015,SolidWorks (Beginner),Design (CAD) Courses,Without Referral,Student,m
+203,احمد,Ahmad,غلامی,Gholami,20,سمنان,Semnan,21,2015,Design of Experiments (DOE),General Courses,Without Referral,Student,m
+204,مرضیه,Marzieh,حاجی میرزائی,Haji Mirzaei,23,قم,Qom,26,2015,Optimization in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+205,زهرا,Zahra,بالیده,Balideh,22,لرستان,Lorestan,16,2015,CATIA (Beginner),Design (CAD) Courses,Without Referral,Student,f
+206,شهره,Shohreh,شفقی,Shafaqi,21,خوزستان,Khuzestan,7,2015,Data Science with Python,General Courses,Without Referral,Student,f
+207,کیوان,Keyvan,تیموری,Timuri,22,اصفهان,Esfahan,11,2015,OpenFOAM (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+208,فرید,Farid,بهزادپور,Behzadpour,22,مازندران,Mazandaran,3,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+209,بهنام,Behnam,فراشی,Farashi,24,آذربایجان شرقی,East Azarbaijan,4,2015,Geomagic Design (Reverse Engineering CAD),Manufacturing & Production Courses,Without Referral,Engineer,m
+210,حسین,Hossein,شیری,Shiri,22,لرستان,Lorestan,16,2015,Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+211,محمدرضا,Mohammadreza,صفری,Saffari,22,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,C++ Programming,General Courses,Without Referral,Student,m
+212,tuxfnxfcm,ipfxafbmgcz,czbseii,fslxja,21,قزوین,Qazvin,27,2015,3D Printer Building Workshop,Manufacturing & Production Courses,Without Referral,Student,f
+213,جواد,Javad,روستا,Rostam,26,خراسان شمالی,North Khorasan,29,2015,Simulation and Analysis with LS-DYNA (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+214,حدیث,Hadis,دهقانی,Dehqani,24,لرستان,Lorestan,16,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Engineer,f
+215,الهام,Elham,قاسمیان,Ghasemian,22,کرمان,Kerman,9,2015,Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+216,محسن,Mohsen,رمضان پور,Ramadanpour,25,خراسان رضوی,Khorasan Razavi,10,2015,Sheet Metal (Press/Stamping) Die Design in SolidWorks,Mold & Die Processes,Without Referral,Engineer,m
+85,ندا,Neda,رحمتی,Rahmati,20,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Student,f
+218,قاسم,Ghasem,سوری,Souri,20,اصفهان,Esfahan,11,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Student,m
+219,سعید,Saeed,وحدتی,Vahdati,23,تهران,Tehran,24,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,m
+220,امیر,Amir,نصردهزیری,Nasrdehziری,22,آذربایجان غربی,Western Azerbaijan,5,2015,Meshing and Pre-processing with HyperMesh,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+221,یاسمن,Yasaman,جانقربان,Janqorban,22,کردستان,Kurdistan,13,2015,Citation Management with EndNote,General Courses,Without Referral,Student,f
+222,محسن,Mohsen,احمدی,Ahmadi,21,خراسان شمالی,North Khorasan,29,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+223,طاهره,Tahereh,شیرزادثمرین,Shirzad Tamrin,22,اردبیل,Ardabil,25,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Student,f
+202,امید,Omid,ایمانی,Imani,21,یزد,Yazd,22,2015,SolidWorks (Advanced),Design (CAD) Courses,Without Referral,Student,m
+225,ریحانه,Reyhaneh,نوروزی,Nowruzian,21,قزوین,Qazvin,27,2015,Citation Management with EndNote,General Courses,Without Referral,Student,f
+213,جواد,Javad,روستا,Rostam,26,خراسان شمالی,North Khorasan,29,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+227,جواد,Javad,طرقی,Torki,21,اردبیل,Ardabil,25,2015,Bolt and Fastener Testing,Manufacturing & Production Courses,Without Referral,Student,m
+150,آتنا,Atena,شیخ زاده,Sheikhzadeh,22,فارس,Fars,8,2015,Simulation with DEFORM (Advanced),Mold & Die Processes,Without Referral,Student,f
+229,مرتضی,Morteza,باقرپور,Bagherpour,22,فارس,Fars,8,2015,Geomagic Control (3D Inspection/Metrology),Manufacturing & Production Courses,Without Referral,Student,m
+230,سمانه,Samaneh,براهوئی,Barahoui,22,اردبیل,Ardabil,25,2015,Scripting in ABAQUS (Python),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+231,مریم,Maryam,ویسی,Veisi,28,کرمانشاه,Kermanshah,6,2015,MATLAB (Beginner),General Courses,Without Referral,Engineer,f
+232,سمانه,Samaneh,عیوضی,Ayoobi,23,کردستان,Kurdistan,13,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,f
+233,سمیرا,Samira,صادقی صادق آباد,Sadeghi Sadeqabad,21,کرمانشاه,Kermanshah,6,2015,Python Programming,General Courses,Without Referral,Student,f
+234,حمید,Hamid,قاسمی,Ghasemi,27,اصفهان,Esfahan,11,2015,Plastic Injection Mold Design in SolidWorks,Mold & Die Processes,Without Referral,Engineer,m
+235,ریحانه,Reyhaneh,منصوری,Mansouri,25,تهران,Tehran,24,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Others,f
+236,ملیکا,Melika,ملکی,Maleki,30,خوزستان,Khuzestan,7,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Researcher,f
+236,ملیکا,Melika,ملکی,Maleki,30,خوزستان,Khuzestan,7,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Researcher,f
+237,مهدی,Mahdi,شعبانلو,Shabanloo,20,خراسان شمالی,North Khorasan,29,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Student,m
+238,هادی,Hadi,بهشتی نژاد,Beheshti Nejad,33,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Multibody Dynamics Simulation with MSC Adams,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+239,ناصر,Naser,زارعی کردشولی,Zarei Kordshouli,30,البرز,Alborz,31,2015,OpenFOAM (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+240,آریا,Aria,قره داغی,Gharadakhi,25,کرمان,Kerman,9,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Student,m
+241,زینب,Zeinab,سعیدی دهکی,Saidi Dehaki,21,مرکزی,Markazi,1,2015,Point Cloud Processing in CATIA (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,f
+242,احمد,Ahmad,حیدری ارجلو,Heydari Arjalu,22,قزوین,Qazvin,27,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Student,m
+242,احمد,Ahmad,حیدری ارجلو,Heydari Arjalu,22,قزوین,Qazvin,27,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Student,m
+243,فاطمه,Fatemeh,سلیمانی ساردو,Soleimani Sardou,21,بوشهر,Bushehr,19,2015,FORTRAN Programming for CFD Applications,Fluid Mechanics Courses,Without Referral,Student,f
+244,یوسف,Yousef,اعظمی دولت آبادی,Azami Dolat Abadi,26,قزوین,Qazvin,27,2015,Citation Management with EndNote,General Courses,Without Referral,Engineer,m
+245,رضا,Reza,مقدسی,Maqdisi,24,لرستان,Lorestan,16,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Engineer,m
+245,رضا,Reza,مقدسی,Maqdisi,24,لرستان,Lorestan,16,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Engineer,m
+246,صبا,Saba,زرگ زاهی,Zargh Zahi,29,مازندران,Mazandaran,3,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Engineer,f
+247,معصومه,Masoumeh,شیبانیان,Sheibaniyan,34,تهران,Tehran,24,2015,Python Programming,General Courses,Without Referral,Engineer,f
+155,مصطفی,Mostafa,محمدعلی زاده مقدم,Mohammad Ali Zadeh Moghaddam,25,آذربایجان شرقی,East Azarbaijan,4,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Researcher,m
+249,مهتاب,Mahtab,اعرابی,Arabian,26,خراسان رضوی,Khorasan Razavi,10,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Researcher,f
+250,سیما,Sima,ساریخانی قلعه باباخانی,Sari Khani Qaleh Baba Khani,24,مازندران,Mazandaran,3,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Engineer,f
+251,عرفان,Erfan,جاندانه,Jandaneh,31,قم,Qom,26,2015,Data Science with Python,General Courses,Without Referral,Engineer,m
+252,مهناز,Mahnaz,علوی,Alavi,21,لرستان,Lorestan,16,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Student,f
+253,حمید,Hamid,قلیزاده,Gholizadeh,30,یزد,Yazd,22,2015,Sheet Metal (Press/Stamping) Die Design in SolidWorks,Mold & Die Processes,Without Referral,Engineer,m
+254,نازیلا,Nazila,جهانشاهی,Jahanshahi,23,زنجان,Zanjan,20,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+255,امیرعلی,Amirali,کریمیان,Karimian,27,اصفهان,Esfahan,11,2015,ANSYS Workbench Mechanical (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+256,مجید,Majid,یاری,Yari,23,مرکزی,Markazi,1,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Student,m
+257,سمیرا,Samira,محمدی,Mohammadi,20,اردبیل,Ardabil,25,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,f
+258,عاطفه,Atefeh,پورنجفی,Pournajafi,22,قزوین,Qazvin,27,2015,OpenFOAM (Beginner),Fluid Mechanics Courses,Without Referral,Student,f
+259,یوسف,Yousef,کریمی,Karimi,24,سمنان,Semnan,21,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+260,محسن,Mohsen,میرنژاددرزی,Miranajad Darzi,23,کرمان,Kerman,9,2015,Design of Experiments (DOE),General Courses,Without Referral,Student,m
+261,مسعود,Masoud,صفری,Saffari,20,سمنان,Semnan,21,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Student,m
+262,لیلا,Leila,عبدالتاجدینی,Abdol-Tajedini,23,اردبیل,Ardabil,25,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Student,f
+252,مهناز,Mahnaz,علوی,Alavi,21,لرستان,Lorestan,16,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Student,f
+264,وحید,Vahid,حسینی,Hosseini,20,مازندران,Mazandaran,3,2015,ANSYS Workbench Mechanical (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+265,مصطفی,Mostafa,وارسته,Varasteh,22,لرستان,Lorestan,16,2015,Geomagic Control (3D Inspection/Metrology),Manufacturing & Production Courses,Without Referral,Student,m
+266,فاطمه,Fatemeh,قضاوی خوراسگانی,Ghazavi Khorasgani,26,مرکزی,Markazi,1,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Researcher,f
+84,سمیرا,Samira,جهانخواه,Jahanvakh,24,مرکزی,Markazi,1,2015,Forging Die Design (Advanced),Mold & Die Processes,Without Referral,Engineer,f
+268,ابراهیم,Ebrahim,مردشتی,Mardashti,31,خراسان شمالی,North Khorasan,29,2015,Python Programming,General Courses,Without Referral,Researcher,m
+269,مینا,Mina,مرادی,Moradi,21,کرمانشاه,Kermanshah,6,2015,"Steel Selection Guide (Stahlschlüssel / ""Key to Steel"" reference)",Manufacturing & Production Courses,Without Referral,Student,f
+270,آتنا,Atena,کوهی,Kohi,26,اصفهان,Esfahan,11,2015,Data Science with Python,General Courses,Without Referral,Researcher,f
+271,تورج,Touraj,ابومعاش زاده,Abouma'ash Zadeh,22,زنجان,Zanjan,20,2015,AutoCAD (General),Design (CAD) Courses,Without Referral,Student,m
+184,پیمان,Peyman,غفاری نقنه,Ghaffari Naqneh,20,خراسان جنوبی,South Khorasan,30,2015,Simulation with DEFORM (Advanced),Mold & Die Processes,Without Referral,Student,m
+273,عاطفه,Atefeh,ساعدی,Saadi,22,اردبیل,Ardabil,25,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Student,f
+143,پگاه,Pegah,دهقان منشادی,Dehghan Monshadi,34,آذربایجان شرقی,East Azarbaijan,4,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Engineer,f
+275,المیرا,Elmira,امانی,Emani,32,مازندران,Mazandaran,3,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,f
+276,معصومه,Masoumeh,زنده بودی,Zendeh Boodi,25,گیلان,Gilan,2,2015,3D Printer Building Workshop,Manufacturing & Production Courses,Without Referral,Others,f
+277,لادن,Ladan,شاهوزائی,Shahvazai,20,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Student,f
+278,مریم,Maryam,اعظمی,Azemi,20,کردستان,Kurdistan,13,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Student,f
+185,الهام,Elham,حمیدی,Hamidi,20,خوزستان,Khuzestan,7,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,f
+280,میلاد,Milad,باطنی مقدم,Bāṭinī Moghaddam,25,آذربایجان شرقی,East Azarbaijan,4,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Researcher,m
+281,فائزه,Faezeh,عزیزی,Azizi,21,لرستان,Lorestan,16,2015,Multibody Dynamics Simulation with MSC Adams,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+282,هادی,Hadi,موتاب محجوب,Motab Mahjoob,21,فارس,Fars,8,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,m
+283,سمیرا,Samira,کربلائی میرزائی,Karbalai Mirzai,43,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Citation Management with EndNote,General Courses,Without Referral,Engineer,f
+284,نیما,Nima,جانکی,Janki,23,قم,Qom,26,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+87,سپهر,Sepehr,عباسی,Abbasi,22,سمنان,Semnan,21,2015,OpenFOAM (Advanced),Fluid Mechanics Courses,Without Referral,Student,m
+286,محمدجواد,Mohammadjavad,پاک نژاد,Paknejad,23,خوزستان,Khuzestan,7,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Student,m
+287,سعید,Saeed,میرزازاد,Mirzazadeh,22,اردبیل,Ardabil,25,2015,Reliability Engineering,Manufacturing & Production Courses,Without Referral,Student,m
+78,بهزاد,Behzad,هشتادانی,Hashtadani,22,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Forging Die Design (Advanced),Mold & Die Processes,Without Referral,Student,m
+125,یوسف,Yousef,مهدوی پور,Mahdavi Pour,22,سمنان,Semnan,21,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,m
+290,نازنین,Nazanin,علوئی,Alavi,27,آذربایجان غربی,Western Azerbaijan,5,2015,Optimization in ANSYS,Fluid Mechanics Courses,Without Referral,Researcher,f
+291,علیرضا,Alireza,وفائی,Vafaee,21,گلستان,Golestan,28,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+292,ستاره,Setareh,لجم اورک,Lajam Orok,21,خراسان جنوبی,South Khorasan,30,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Student,f
+293,سعید,Saeed,فولادی,Fooladi,20,قم,Qom,26,2015,Scripting in ABAQUS (Python),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+294,flnlmhgpgi,jrrtct,ay,afi,24,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Gear Design with KISSsoft,Manufacturing & Production Courses,Without Referral,Others,f
+295,کیمیا,Kimia,فروزش,Forouzesh,28,مرکزی,Markazi,1,2015,Simulation and Analysis with LS-DYNA (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+296,کوروش,Kourosh,بهمنی,Bahmani,26,بوشهر,Bushehr,19,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Researcher,m
+297,حسین,Hossein,جلالی موسوی,Jalali Mousavi,21,قم,Qom,26,2015,3D Printer Building Workshop,Manufacturing & Production Courses,Without Referral,Student,m
+194,سمیرا,Samira,مصطفائی,Mostafavi,21,کردستان,Kurdistan,13,2015,Forging Die Design (Advanced),Mold & Die Processes,Without Referral,Student,f
+299,ندا,Neda,توکلی,Tavakoli,21,کرمان,Kerman,9,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Student,f
+300,بهروز,Behrouz,قانون,Ghanoun,21,زنجان,Zanjan,20,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+301,مصطفی,Mostafa,درویشی,Darvishi,21,اصفهان,Esfahan,11,2015,Point Cloud Processing in CATIA (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,m
+302,مهدی,Mahdi,الهامی نسب,Alami Nasab,24,هرمزگان,Hormozgan,23,2015,Discrete Phase Model (DPM) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+258,عاطفه,Atefeh,پورنجفی,Pournajafi,22,قزوین,Qazvin,27,2015,OpenFOAM (Advanced),Fluid Mechanics Courses,Without Referral,Student,f
+304,پرستو,Parastoo,شاکرمی,Shakeri,32,اردبیل,Ardabil,25,2015,Simulation with DEFORM (Advanced),Mold & Die Processes,Without Referral,Researcher,f
+305,اعظم,Azam,کریمی,Karimi,23,خراسان رضوی,Khorasan Razavi,10,2015,FORTRAN Programming for CFD Applications,Fluid Mechanics Courses,Without Referral,Student,f
+306,یاسر,Yaser,فیضی,Feyzi,28,آذربایجان شرقی,East Azarbaijan,4,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Researcher,m
+307,اصغر,Asghar,شهروسوند,Shahravand,20,خوزستان,Khuzestan,7,2015,Composite Analysis in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+308,امیرحسین,Amirhossein,صباغ,Sabbagh,22,اردبیل,Ardabil,25,2015,Point Cloud Processing in CATIA (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,m
+309,میلاد,Milad,خانی اولادشنبه,Khan-e Oladshanbeh,24,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Reliability Engineering,Manufacturing & Production Courses,Without Referral,Student,m
+310,نرگس,Narges,یعقوبی فر,Yaqoobi Far,23,خراسان شمالی,North Khorasan,29,2015,Discrete Phase Model (DPM) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+311,محمدحسین,Mohammadhossein,آرامش,Calmness,20,قزوین,Qazvin,27,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Student,m
+312,نگار,Negar,پیروزی,Victory,24,البرز,Alborz,31,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Researcher,f
+313,نازیلا,Nazila,کریمیان,Karimian,39,زنجان,Zanjan,20,2015,Thermal and Creep Subroutines in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+314,سمانه,Samaneh,مردی,Mardi,23,قزوین,Qazvin,27,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+315,مینا,Mina,حسینی,Hosseini,25,خراسان شمالی,North Khorasan,29,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Others,f
+316,امید,Omid,روحی بنه کهل,Rohi Ben Kehal,25,هرمزگان,Hormozgan,23,2015,General Calibration (Metrology),Manufacturing & Production Courses,Without Referral,Student,m
+317,سجاد,Sajjad,بوربوراژدری,Borborajdari,24,لرستان,Lorestan,16,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,m
+318,اعظم,Azam,سعیدی,Saidi,25,کرمانشاه,Kermanshah,6,2015,Data Science with Python,General Courses,Without Referral,Engineer,f
+319,حمید,Hamid,توفیق,Tavakol,23,آذربایجان غربی,Western Azerbaijan,5,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+273,عاطفه,Atefeh,ساعدی,Saadi,22,اردبیل,Ardabil,25,2015,Hydraulics & Pneumatics (Advanced),Fluid Mechanics Courses,Without Referral,Student,f
+321,سپهر,Sepehr,کشانی,Kashani,22,قم,Qom,26,2015,MATLAB (Beginner),General Courses,Without Referral,Student,m
+292,ستاره,Setareh,لجم اورک,Lajam Orok,21,خراسان جنوبی,South Khorasan,30,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Student,f
+323,ندا,Neda,ده پویه,Dehpooyeh,23,خراسان جنوبی,South Khorasan,30,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,f
+324,کوروش,Kourosh,پیرویسی,Pirouysi,25,گلستان,Golestan,28,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+295,کیمیا,Kimia,فروزش,Forouzesh,28,مرکزی,Markazi,1,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+326,سپیده,Sepideh,اجباری شنگل آباد,Ajbari Shangalabad,21,مازندران,Mazandaran,3,2015,"Pressure Vessel Design per ASME Section VIII, Division 2",Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+327,فاطمه,Fatemeh,طرفی,Tarafi,26,خراسان جنوبی,South Khorasan,30,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Student,f
+328,سجاد,Sajjad,بیدار,Bidar,21,خراسان جنوبی,South Khorasan,30,2015,Plastic Injection Molding Process Simulation with Moldflow,Mold & Die Processes,Without Referral,Student,m
+329,مسعود,Masoud,موسوی,Mousavi,23,همدان,Hamedan,14,2015,Gear Design with KISSsoft,Manufacturing & Production Courses,Without Referral,Student,m
+330,مصطفی,Mostafa,الیاسی,Elyasi,21,فارس,Fars,8,2015,Data Science with Python,General Courses,Without Referral,Student,m
+331,زیبا,Ziba,رضائی زهرانی,Rezai Zahrani,22,ایلام,Ilam,17,2015,C++ Programming,General Courses,Without Referral,Student,f
+332,مینا,Mina,رشیدی,Rashidi,21,یزد,Yazd,22,2015,Forging Die Design (Beginner),Mold & Die Processes,Without Referral,Student,f
+333,شکوفه,Shokoufeh,اکبری,Akbari,21,کردستان,Kurdistan,13,2015,MATLAB (Beginner),General Courses,Without Referral,Student,f
+334,فائزه,Faezeh,حسن‌زاده,Hasanzadeh,27,همدان,Hamedan,14,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),General Courses,Without Referral,Others,f
+335,یلدا,Yalda,مافی,Mafi,21,فارس,Fars,8,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),General Courses,Without Referral,Student,f
+336,بیتا,Bita,محمدی,Mohammadi,24,کردستان,Kurdistan,13,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Others,f
+337,هادی,Hadi,تهرانچی,Tehranchi,23,قم,Qom,26,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+338,مهناز,Mahnaz,درودی,Darudi,27,بوشهر,Bushehr,19,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Student,f
+339,فریدون,Fereydoun,کیاکجوری,Kiyakojuri,25,آذربایجان شرقی,East Azarbaijan,4,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Engineer,m
+340,ایمان,Iman,رئیسی,Raisi,28,کرمان,Kerman,9,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Others,m
+341,هانیه,Haniyeh,اکبری,Akbari,20,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,SolidWorks (Beginner),Design (CAD) Courses,Without Referral,Student,f
+317,سجاد,Sajjad,بوربوراژدری,Borborajdari,24,لرستان,Lorestan,16,2015,Forging Die Design (Advanced),Mold & Die Processes,Without Referral,Student,m
+343,اعظم,Azam,مجتهدی,Mojtahedi,24,خراسان جنوبی,South Khorasan,30,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+344,نیما,Nima,آدینه,Adineh,22,ایلام,Ilam,17,2015,MATLAB (Beginner),General Courses,Without Referral,Student,m
+345,عادل,Adel,دلخواه,Delkhah,21,یزد,Yazd,22,2015,VUMAT Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+346,افسانه,Afsaneh,صادق,Sadegh,26,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Micromechanics,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,f
+347,دانیال,Danial,رحیمی دهاقانی,Rahimi Dehaghani,23,لرستان,Lorestan,16,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Student,m
+348,فرید,Farid,مزرعه فراهانی,Farahani Farm,28,کرمان,Kerman,9,2015,FORTRAN Programming for CFD Applications,Fluid Mechanics Courses,Without Referral,Student,m
+349,ملیکا,Melika,دریس,Dariz,23,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Student,f
+349,ملیکا,Melika,دریس,Dariz,23,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,f
+350,محمدحسین,Mohammadhossein,بهرام زاده,Bahramzadeh,22,ایلام,Ilam,17,2015,Plastic Injection Mold Design in SolidWorks,Mold & Die Processes,Without Referral,Student,m
+351,آرمان,Arman,زرین کفش,Zarrin Kafsh,20,فارس,Fars,8,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+352,سمیرا,Samira,موسوی نیا,Mousavi Nia,23,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,MATLAB (Beginner),General Courses,Without Referral,Student,f
+353,عرشیا,Arshia,حسین نژاد,Hosseinnajad,20,مرکزی,Markazi,1,2015,VUMAT Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+354,مهدی,Mahdi,بارانی,Barani,23,اردبیل,Ardabil,25,2015,Citation Management with EndNote,General Courses,Without Referral,Student,m
+355,مهتاب,Mahtab,دهقان دهنوی,Dehghan Dehnoei,22,خراسان رضوی,Khorasan Razavi,10,2015,Design of Experiments (DOE),General Courses,Without Referral,Student,f
+356,کبری,Kobra,خسروانی شیری,Khosravani Shiri,22,سمنان,Semnan,21,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Student,f
+357,آیدا,Aida,عزیزی کله سر,Azizi Kalleh Sar,20,زنجان,Zanjan,20,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,f
+358,کامران,Kamran,مظاهری,Mozaheri,40,ایلام,Ilam,17,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Researcher,m
+359,اصغر,Asghar,رفیعی,Rafiei,26,آذربایجان شرقی,East Azarbaijan,4,2015,Optimization in ANSYS,Fluid Mechanics Courses,Without Referral,Others,m
+147,عاطفه,Atefeh,راستگو,Rastgo,24,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Autodesk Inventor (Advanced),Design (CAD) Courses,Without Referral,Engineer,f
+361,امیرحسین,Amirhossein,عباسی گراوند,Abasi Garavand,21,لرستان,Lorestan,16,2015,Scripting in ABAQUS (Python),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+362,پیمان,Peyman,عبدی موسی آبادی,Abdi Moussa Abadi,20,همدان,Hamedan,14,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Student,m
+363,سمانه,Samaneh,زائری,Zaeri,25,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Discrete Phase Model (DPM) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+364,معصومه,Masoumeh,آقائی,Aghaei,26,بوشهر,Bushehr,19,2015,Python Programming,General Courses,Without Referral,Engineer,f
+365,ریحانه,Reyhaneh,مجیدی,Majidi,30,مرکزی,Markazi,1,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Engineer,f
+366,پویا,Pouya,تارخ,Tarikh,21,خراسان شمالی,North Khorasan,29,2015,Industrial/Engineering Drawing Interpretation (Blueprint Reading),Manufacturing & Production Courses,Without Referral,Student,m
+367,امیرعلی,Amirali,سبحانی,Sobhani,23,آذربایجان غربی,Western Azerbaijan,5,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Student,m
+368,رامین,Ramin,خادم,Khadam,20,فارس,Fars,8,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,m
+369,یاسر,Yaser,زاروزائی,Zarrouzai,25,خراسان شمالی,North Khorasan,29,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Researcher,m
+370,زینب,Zeinab,دست‌آویز,Dast-Aviz,21,فارس,Fars,8,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+371,الهه,Elaheh,نیک شعار,Nika Shahrar,22,قم,Qom,26,2015,Simulation with XFlow,Fluid Mechanics Courses,Without Referral,Student,f
+367,امیرعلی,Amirali,سبحانی,Sobhani,23,آذربایجان غربی,Western Azerbaijan,5,2015,Plastic Injection Mold Design in CATIA (Advanced),Mold & Die Processes,Without Referral,Student,m
+76,هادی,Hadi,ایزدیان,Izadyan,22,کرمان,Kerman,9,2015,ANSYS Fluent (Advanced),Fluid Mechanics Courses,Without Referral,Student,m
+374,الهه,Elaheh,بهار,Bahaar,23,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Hydraulics & Pneumatics (Advanced),Fluid Mechanics Courses,Without Referral,Student,f
+375,یوسف,Yousef,سالاری هنزاء,Salari Hanza,31,بوشهر,Bushehr,19,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Others,m
+376,خسرو,Khosrow,بهارستانی,Baharestani,21,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Student,m
+377,نرگس,Narges,رحمتی,Rahmati,26,خراسان شمالی,North Khorasan,29,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Researcher,f
+378,فریدون,Fereydoun,زندی,Zandi,23,خوزستان,Khuzestan,7,2015,Plastic Injection Molding Process Simulation with Moldflow,Mold & Die Processes,Without Referral,Student,m
+379,نگار,Negar,اسدسنگابی,Asad Sangabi,27,لرستان,Lorestan,16,2015,Discrete Phase Model (DPM) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Others,f
+380,امید,Omid,کریمی,Karimi,21,هرمزگان,Hormozgan,23,2015,ANSYS Workbench Mechanical (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+381,عاطفه,Atefeh,شکارچی,Hunter,22,گیلان,Gilan,2,2015,Composite Analysis in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+382,محمدجواد,Mohammadjavad,ملکوتی خواه,Malkouti Khah,23,تهران,Tehran,24,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+383,وحید,Vahid,موسوی تاکامی,Mousavi Takami,25,یزد,Yazd,22,2015,Simulation and Analysis with LS-DYNA (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+384,علیرضا,Alireza,عبدل آبادی,Abdol Abadi,21,ایلام,Ilam,17,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Student,m
+385,مائده,Maedeh,سیاری,Siyari,33,کرمانشاه,Kermanshah,6,2015,Hydraulics & Pneumatics (Beginner),Fluid Mechanics Courses,Without Referral,Researcher,f
+386,الناز,Elnaz,قاضوی,Qazavi,20,لرستان,Lorestan,16,2015,Citation Management with EndNote,General Courses,Without Referral,Student,f
+387,محمدجواد,Mohammadjavad,محققیان گورتانی,Moghadam Gourtani,21,آذربایجان شرقی,East Azarbaijan,4,2015,Geomagic Control (3D Inspection/Metrology),Manufacturing & Production Courses,Without Referral,Student,m
+388,جعفر,Jafar,آزادی‌خواه,Freedom-seeker,30,کرمان,Kerman,9,2015,MATLAB (Beginner),General Courses,Without Referral,Engineer,m
+389,علی,Ali,میرکی,Mirkhi,20,آذربایجان شرقی,East Azarbaijan,4,2015,Excel (Beginner),General Courses,Without Referral,Student,m
+389,علی,Ali,میرکی,Mirkhi,20,آذربایجان شرقی,East Azarbaijan,4,2015,Excel (Advanced),General Courses,Without Referral,Student,m
+390,محمد,Mohammad,دژند,Dezhand,22,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Working with ABAQUS Input (INP) Files,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+391,مصطفی,Mostafa,زارع,Zarei,21,البرز,Alborz,31,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,m
+392,nxfeevr,oymmbbt,jzysascuem,thlr,20,زنجان,Zanjan,20,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+392,رویا,Roya,ملائی,Malai,20,زنجان,Zanjan,20,2015,ABAQUS (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+393,نوشین,Nooshin,حسن‌پور,Hasanpour,27,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+394,عماد,Emad,میرزائی,Mirzaei,22,زنجان,Zanjan,20,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Student,m
+395,علی,Ali,سعیدی,Saidi,28,فارس,Fars,8,2015,3D Printer Building Workshop,Manufacturing & Production Courses,Without Referral,Engineer,m
+396,راضیه,Razieh,شاملوجانی بیگ,Shamloojani Beig,29,اصفهان,Esfahan,11,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Others,f
+397,ابوالفضل,Abolfazl,میرعبدالهی,Mireabdollahi,23,همدان,Hamedan,14,2015,AUTODYN,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+398,سهراب,Sohrab,احمدیان,Ahmadian,23,قم,Qom,26,2015,Citation Management with EndNote,General Courses,Without Referral,Student,m
+399,محمد,Mohammad,شعبانی,Shabani,26,البرز,Alborz,31,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+400,میترا,Mitra,کلانتری,Kalantari,21,کردستان,Kurdistan,13,2015,"Pressure Vessel Design per ASME Section VIII, Division 2",Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+401,پارسا,Parsa,نورمندی پور,Noormandi Pour,26,زنجان,Zanjan,20,2015,Multibody Dynamics Simulation with MSC Adams,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+402,ریحانه,Reyhaneh,عبدالمولا,Abdolmola,20,آذربایجان غربی,Western Azerbaijan,5,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Student,f
+403,فاطمه,Fatemeh,جلوه‌گر,Jalvehgar,24,یزد,Yazd,22,2015,Citation Management with EndNote,General Courses,Without Referral,Others,f
+404,حسین,Hossein,شیری,Shiri,23,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Thermal and Creep Subroutines in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+405,نازنین,Nazanin,شادمند,Shadmand,22,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+406,اشکان,Ashkan,شاهدوست,Shahdoost,21,اردبیل,Ardabil,25,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+407,جواد,Javad,روشن,Roushan,21,خوزستان,Khuzestan,7,2015,3D Printer Building Workshop,Manufacturing & Production Courses,Without Referral,Student,m
+408,الهام,Elham,آقاصادقی,Aghasadeghi,21,اصفهان,Esfahan,11,2015,VUMAT Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+409,مرضیه,Marzieh,جعفری پور,Jafari Pour,20,اصفهان,Esfahan,11,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Student,f
+409,مرضیه,Marzieh,جعفری پور,Jafari Pour,20,اصفهان,Esfahan,11,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,f
+410,نادر,Nader,مددی بندانی,Maddadi Bandani,21,آذربایجان شرقی,East Azarbaijan,4,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Student,m
+411,عرشیا,Arshia,افشارمنش,Afshar-Manesh,23,تهران,Tehran,24,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+412,علیرضا,Alireza,فلاحی,Fallahi,23,خراسان جنوبی,South Khorasan,30,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+341,هانیه,Haniyeh,اکبری,Akbari,20,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,SolidWorks (Advanced),Design (CAD) Courses,Without Referral,Student,f
+414,پیمان,Peyman,شاکر,Shaker,22,البرز,Alborz,31,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Student,m
+415,فریبا,Fariba,خلج,Khalaj,22,هرمزگان,Hormozgan,23,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+416,فرزانه,Farzaneh,سلیمانی,Soleimani,24,خراسان شمالی,North Khorasan,29,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Engineer,f
+332,مینا,Mina,رشیدی,Rashidi,21,یزد,Yazd,22,2015,Forging Die Design (Advanced),Mold & Die Processes,Without Referral,Student,f
+418,مرتضی,Morteza,احمدیان,Ahmadian,22,مازندران,Mazandaran,3,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+419,محمدحسین,Mohammadhossein,انگوتی ملاحاجلو,Angooti Molahajloo,25,ایلام,Ilam,17,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Engineer,m
+384,علیرضا,Alireza,عبدل آبادی,Abdol Abadi,21,ایلام,Ilam,17,2015,Autodesk Inventor (Advanced),Design (CAD) Courses,Without Referral,Student,m
+113,سمیرا,Samira,حسینی,Hosseini,21,خراسان رضوی,Khorasan Razavi,10,2015,Simulation with DEFORM (Advanced),Mold & Die Processes,Without Referral,Student,f
+422,نوشین,Nooshin,میرباقری,Mirbagheri,23,زنجان,Zanjan,20,2015,Siemens NX (Advanced),Design (CAD) Courses,Without Referral,Student,f
+423,عاطفه,Atefeh,بیکلری,Bakeri,25,خوزستان,Khuzestan,7,2015,CATIA (Expert Level / Master Class),Design (CAD) Courses,Without Referral,Engineer,f
+424,صادق,Sadegh,غلامی,Gholami,21,لرستان,Lorestan,16,2015,45 Practical Engineering Techniques,Manufacturing & Production Courses,Without Referral,Student,m
+425,فریدون,Fereydoun,کریمی,Karimi,25,کرمانشاه,Kermanshah,6,2015,Pump Design with CFturbo,Fluid Mechanics Courses,Without Referral,Researcher,m
+426,سیما,Sima,شفائی,Shafa'i,20,آذربایجان شرقی,East Azarbaijan,4,2015,Fatigue Life Estimation with MSC Fatigue,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+427,مرضیه,Marzieh,خزاعل,Khazaal,22,تهران,Tehran,24,2015,Plastic Injection Mold Design in CATIA (Beginner),Mold & Die Processes,Without Referral,Student,f
+428,عادل,Adel,بابائی,Babaei,23,آذربایجان شرقی,East Azarbaijan,4,2015,Gear Design with KISSsoft,Manufacturing & Production Courses,Without Referral,Student,m
+429,محسن,Mohsen,مهدوی مطلق,Mahdavi Motlagh,22,البرز,Alborz,31,2015,ANSYS Fluent (Beginner),Fluid Mechanics Courses,Without Referral,Student,m
+430,هانیه,Haniyeh,حاجی پور,Hajipour,22,اصفهان,Esfahan,11,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,f
+431,امیر,Amir,کریمی,Karimi,21,گلستان,Golestan,28,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+432,محسن,Mohsen,قنبری فرد,Qanbari-Fard,36,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Student,m
+433,عاطفه,Atefeh,مهدی پور,Mahdipur,33,سمنان,Semnan,21,2015,Gas Turbine Analysis with GasTurb,Fluid Mechanics Courses,Without Referral,Student,f
+434,سامان,Saman,محمدزاده,Mohammadzadeh,22,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,AutoCAD (General),Design (CAD) Courses,Without Referral,Student,m
+435,پگاه,Pegah,ایروانی,Iravani,22,سمنان,Semnan,21,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,f
+436,میلاد,Milad,مقدم فر,Moghaddamfar,20,مازندران,Mazandaran,3,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,m
+437,امیرحسین,Amirhossein,بیگی,Biggy,21,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,Plastic Injection Molding Process Simulation with Moldflow,Mold & Die Processes,Without Referral,Student,m
+438,ملیکا,Melika,غروی,Gharavi,22,کرمان,Kerman,9,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,f
+439,زهرا,Zahra,عموعلی,Amou Ali,21,کرمان,Kerman,9,2015,Fluid–Structure Interaction (FSI) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+440,محدثه,Mohadeseh,عابدین زاده,Abedin Zadeh,21,کهگیلویه و بویراحمد,Kohgiloyeh Boyerahmad,18,2015,Blast/Explosion Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+441,محسن,Mohsen,مرادپور,Moradpour,23,البرز,Alborz,31,2015,VUMAT Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+442,راضیه,Razieh,صدیق,Sadiq,24,فارس,Fars,8,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Engineer,f
+443,نازیلا,Nazila,بیات,Bayat,23,ایلام,Ilam,17,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Student,f
+444,فریبا,Fariba,قاسمعلی,Ghasemali,22,هرمزگان,Hormozgan,23,2015,Vibration Simulation in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+445,امیرحسین,Amirhossein,صوفی,Sufi,23,قم,Qom,26,2015,Simulation with COMSOL,Fluid Mechanics Courses,Without Referral,Student,m
+446,لیلا,Leila,کعب خیری,Kaab Khayri,21,فارس,Fars,8,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,f
+447,هادی,Hadi,قلی زاده,Gholizadeh,21,قم,Qom,26,2015,Micromechanics,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+448,تورج,Touraj,یارمحمدزائی,Yar Mohammad Zai,23,قم,Qom,26,2015,Point Cloud Processing in SolidWorks (Reverse Engineering),Manufacturing & Production Courses,Without Referral,Student,m
+449,محمود,Mahmoud,کویری,Kaviri,23,خوزستان,Khuzestan,7,2015,Subroutine Development in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+450,عاطفه,Atefeh,شویچی,Shuychi,25,اصفهان,Esfahan,11,2015,Siemens NX (Beginner),Design (CAD) Courses,Without Referral,Engineer,f
+451,یوسف,Yousef,حسن‌زاده جوشقان,Hosseinzadeh Jushqan,21,سیستان وبلوچستان,Sistan and Baluchistan,12,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+411,عرشیا,Arshia,افشارمنش,Afshar-Manesh,23,تهران,Tehran,24,2015,ANSYS Fluent (Advanced),Fluid Mechanics Courses,Without Referral,Student,m
+383,وحید,Vahid,موسوی تاکامی,Mousavi Takami,25,یزد,Yazd,22,2015,Simulation and Analysis with LS-DYNA (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+454,راضیه,Razieh,عربلو,Arablou,23,کرمان,Kerman,9,2015,MATLAB (Beginner),General Courses,Without Referral,Student,f
+455,هادی,Hadi,ملائی,Malai,23,هرمزگان,Hormozgan,23,2015,Fracture Mechanics in ABAQUS,Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+456,مجید,Majid,جعفری نعیمی,Jafari Naeemi,30,سمنان,Semnan,21,2015,Discrete Phase Model (DPM) Simulation in ANSYS,Fluid Mechanics Courses,Without Referral,Others,m
+457,سعید,Saeed,ابراهیمی درمیانی,Ibrahimi Darmiani,21,تهران,Tehran,24,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Student,m
+458,فرید,Farid,تناور,Tanavar,21,فارس,Fars,8,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+459,لیلا,Leila,غیاثوند,Ghayasvand,26,کرمانشاه,Kermanshah,6,2015,Geomagic Control (3D Inspection/Metrology),Manufacturing & Production Courses,Without Referral,Engineer,f
+460,هانیه,Haniyeh,فیروزی,Firoozi,28,چهارمحال و بختیاری,Chaharmahal and Bakhtiari,15,2015,AutoCAD (General),Design (CAD) Courses,Without Referral,Researcher,f
+461,ناصر,Naser,محمدی,Mohammadi,28,لرستان,Lorestan,16,2015,Simulation with DEFORM (Beginner),Mold & Die Processes,Without Referral,Student,m
+462,شاهین,Shahin,نقی زاده قهدریجانی,Naghizadeh Qahderijani,20,هرمزگان,Hormozgan,23,2015,Autodesk Inventor (Beginner),Design (CAD) Courses,Without Referral,Student,m
+463,شهره,Shohreh,اقبالی فر,Eghbali Far,21,فارس,Fars,8,2015,FORTRAN Programming for CFD Applications,Fluid Mechanics Courses,Without Referral,Student,f
+464,عاطفه,Atefeh,رحمانی,Rahmani,23,هرمزگان,Hormozgan,23,2015,Simulation and Analysis with LS-DYNA (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Student,f
+465,مهدی,Mahdi,جوینی,Javini,23,مرکزی,Markazi,1,2015,Data Science with Python,General Courses,Without Referral,Student,m
+466,الهام,Elham,محمدی,Mohammadi,22,یزد,Yazd,22,2015,OpenFOAM (Advanced),Fluid Mechanics Courses,Without Referral,Student,f
+467,یوسف,Yousef,فضیله,Fazileh,21,همدان,Hamedan,14,2015,Steel Selection and Heat Treatment,Manufacturing & Production Courses,Without Referral,Student,m
+418,مرتضی,Morteza,احمدیان,Ahmadian,22,مازندران,Mazandaran,3,2015,ABAQUS (Advanced),Solid Mechanics & Dynamics Courses,Without Referral,Student,m
+469,کیوان,Keyvan,اکبری باصری,Akbari Basari,21,آذربایجان شرقی,East Azarbaijan,4,2015,SolidWorks (Beginner),Design (CAD) Courses,Without Referral,Student,m
+470,امیرعلی,Amirali,دادستان,Prosecutor,20,آذربایجان شرقی,East Azarbaijan,4,2015,Gear Design with KISSsoft,Manufacturing & Production Courses,Without Referral,Student,m
+471,مهرنوش,Mehrnoosh,پورمند,Pourmand,23,البرز,Alborz,31,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+214,حدیث,Hadis,دهقانی,Dehqani,24,لرستان,Lorestan,16,2015,ANSYS Fluent (Advanced),Fluid Mechanics Courses,Without Referral,Engineer,f
+473,هما,Homa,صفری,Saffari,23,قزوین,Qazvin,27,2015,Mechanical Mechanisms and Their Applications,Manufacturing & Production Courses,Without Referral,Student,f
+474,الهام,Elham,داوند,Davand,26,کرمانشاه,Kermanshah,6,2015,Pump Design with CFturbo,Fluid Mechanics Courses,Without Referral,Others,f
+475,سینا,Sina,بیاناتی,Bayanati,29,اردبیل,Ardabil,25,2015,Composite Fabrication Workshop,Manufacturing & Production Courses,Without Referral,Student,m
+476,سمانه,Samaneh,مدنی,Modani,22,یزد,Yazd,22,2015,Blade Design and Meshing in ANSYS,Fluid Mechanics Courses,Without Referral,Student,f
+477,میلاد,Milad,غلامی,Gholami,24,قم,Qom,26,2015,ABAQUS (Beginner),Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+478,منصور,Mansour,چمن‌آرا,Chamanara,28,هرمزگان,Hormozgan,23,2015,Working with ABAQUS Input (INP) Files,Solid Mechanics & Dynamics Courses,Without Referral,Engineer,m
+479,هانیه,Haniyeh,باغبان,Gardener,22,گیلان,Gilan,2,2015,Acoustic Analysis in STAR-CCM+,Fluid Mechanics Courses,Without Referral,Student,f
+480,مهسا,Mahsa,نظری,Nazari,24,فارس,Fars,8,2015,Finite Element Analysis with MATLAB,Solid Mechanics & Dynamics Courses,Without Referral,Student,f
