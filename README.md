@@ -1,6 +1,6 @@
 # Course Registrations: SQL Queries
 
-Practice project: load, clean, and query a course-registration dataset in MySQL.
+Cleaning and analysis of real course-registration data from Pars Pajouhaan, where I headed the Mechanical Engineering Department.
 
 ## Background
 
