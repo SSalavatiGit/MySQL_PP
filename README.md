@@ -4,8 +4,9 @@ Cleaning and analysis of real course-registration data from Pars Pajouhaan, wher
 
 ## Background
 
-The data is from Pars Pajouhaan, a consultancy and training company. I
-had access to it as head of the Mechanical Engineering Department there.
+Cleaning and analysis of real course-registration data from
+[Pars Pajouhaan](https://parspajouhaan.com/), a consultancy and training
+company, where I headed the Mechanical Engineering Department.
 
 ## Dataset
 
